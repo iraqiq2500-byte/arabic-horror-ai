@@ -1,0 +1,6 @@
+{
+  "name": "AI Horror Cinema",
+  "description": "Dark cinematic short horror films featuring free trailers, rewarded ad unlocks, bilingual EN/AR (LTR/RTL) support, clean video player with optional CC subtitles, and PIN-protected admin and AdMob controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
